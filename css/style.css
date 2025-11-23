@@ -1,0 +1,902 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+/* ================================
+            Common Css End
+================================== */
+
+/* ================================
+            Menu Part Start
+================================== */
+
+
+nav .box {
+    display: flex;
+}
+
+nav .logo {
+    width: 20%;
+}
+
+nav .nav_item {
+    width: 80%;
+    height: 50px;
+    display: flex;
+}
+
+nav .nav_item .item {
+    height: 50px;
+    width: 60%;
+}
+
+nav .nav_item .item ul {
+    text-align: right;
+}
+
+nav .nav_item .item ul li {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+    margin: 0 20px;
+    position: relative;
+}
+
+nav .nav_item .item ul li a {
+    color: #212832;
+}
+
+nav .nav_item .item ul li a i {
+    margin-left: 22px;
+}
+
+nav .nav_item .button {
+    width: 40%;
+    height: 50px;
+}
+
+nav .nav_item .button a {
+    /* width: 102px;
+    height: 40px; */
+   
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    margin-left: 20px;
+    color: #fff;
+    border: 3px solid transparent;
+    padding: 5px 20px;
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+    text-align: right;
+}
+
+nav .nav_item .button span {
+    width: 102px;
+    height: 40px;
+   
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    margin-left: 3px;
+    color: #fff;
+    position: relative;
+}
+
+nav .nav_item .button span .dropdown2 {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    transform: rotateX(90deg);
+    -webkit-transform: rotateX(90deg);
+    -moz-transform: rotateX(90deg);
+    -ms-transform: rotateX(90deg);
+    -o-transform: rotateX(90deg);
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+    background: rgb(16,155,219);
+background: linear-gradient(90deg, rgba(16,155,219,1) 0%, rgba(255,0,144,1) 100%);
+    padding: 10px 20px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+nav .nav_item .button span:hover .dropdown2 {
+    transform: rotateY(0);
+    -webkit-transform: rotateY(0);
+    -moz-transform: rotateY(0);
+    -ms-transform: rotateY(0);
+    -o-transform: rotateY(0);
+}
+
+nav .nav_item .button a:hover {
+    border-color: #fff;
+}
+
+nav .shape {
+    position: absolute;
+    top: -297px;
+    right: -82px;
+    z-index: -1;
+}
+
+nav .nav_item .item ul li .dropdown {
+    background: rgb(16,155,219);
+    background: linear-gradient(90deg, rgba(16,155,219,1) 0%, rgba(255,0,144,1) 100%);
+    position: absolute;
+    top: 30px;
+    left: 0;
+    padding: 10px 20px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    transform: rotateY(90deg);
+    -webkit-transform: rotateY(90deg);
+    -moz-transform: rotateY(90deg);
+    -ms-transform: rotateY(90deg);
+    -o-transform: rotateY(90deg);
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+}
+
+/* nav .nav_item .button span{
+    background: violet;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    padding: 10px 20px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    transform: rotateY(90deg);
+    -webkit-transform: rotateY(90deg);
+    -moz-transform: rotateY(90deg);
+    -ms-transform: rotateY(90deg);
+    -o-transform: rotateY(90deg);
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+} */
+nav .nav_item .item ul li:hover .dropdown {
+    transform: rotateY(0);
+    -webkit-transform: rotateY(0);
+    -moz-transform: rotateY(0);
+    -ms-transform: rotateY(0);
+    -o-transform: rotateY(0);
+}
+
+nav .nav_item .item ul li .dropdown li {
+    display: block;
+}
+
+/* ================================
+            Menu Part End
+================================== */
+
+/* ================================
+            Menu Part Start
+================================== */
+#banner .banner_text h5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    color: #DF6951;
+    margin-top: 168px;
+}
+
+#banner .banner_text h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 84px;
+    color: #181E4B;
+    width: 550px;
+    letter-spacing: -4%;
+    line-height: 89px;
+    margin-top: 24px;
+    margin-bottom: 35px;
+}
+
+#banner .banner_text p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #5E6282;
+    width: 480px;
+}
+
+#banner .banner_text a {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: #fff;
+    border: 3px solid transparent;
+    padding: 5px 20px;
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+    background: #FF0090;
+    margin-top: 45px;
+    margin-bottom: 273px;
+    border: 2px solid transparent;
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+}
+#banner .banner_text a:hover{
+    border: 2px solid #FF0090;
+    color: #000000;
+    background: transparent;
+
+}
+#banner {
+    position: relative;
+    z-index: -2;
+    background: #fff;
+}
+
+#banner img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    overflow: hidden;
+
+}
+
+/* ================================
+            Menu Part End
+================================== */
+
+/* ================================
+            Ngo Part Start
+================================== */
+#ngo {
+    position: relative;
+    overflow: hidden;
+    padding: 94px 0 207px;
+    ;
+}
+
+#ngo .ngo .big_shape {
+    position: absolute;
+    top: -300px;
+    left: -300px;
+}
+
+#ngo .ngo .star {
+    position: absolute;
+    top: 91px;
+    right: 80px;
+}
+
+#ngo .ngo h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #5E6282;
+    text-align: center;
+    margin-bottom: 13px;
+}
+
+#ngo .ngo h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 46px;
+    color: #212832;
+    text-align: center;
+    margin-bottom: 23px;
+}
+
+#ngo .ngo_col .col {
+    padding: 61px 0 119px;
+    width: 22%;
+    margin: 0 10px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 36px;
+    -webkit-border-radius: 36px;
+    -moz-border-radius: 36px;
+    -ms-border-radius: 36px;
+    -o-border-radius: 36px;
+    box-shadow: -28px 28px 30px -3px transparent;
+    -webkit-box-shadow: -28px 28px 30px -3px transparent;
+    -moz-box-shadow: -28px 28px 30px -3px transparent;
+    transition: all linear .5s;
+    margin-bottom: 50px;
+    position: relative;
+    -webkit-transition: all linear .5s;
+    -moz-transition: all linear .5s;
+    -ms-transition: all linear .5s;
+    -o-transition: all linear .5s;
+}
+
+#ngo .ngo_col .col::after {
+    position: absolute;
+    content: '';
+    bottom: -39px;
+    left: -36px;
+    width: 105px;
+    height: 118px;
+    background: #DF5173;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 10px;
+    z-index: -1;
+    visibility: hidden;
+    transition: all linear .5s;
+    -webkit-transition: all linear .5s;
+    -moz-transition: all linear .5s;
+    -ms-transition: all linear .5s;
+    -o-transition: all linear .5s;
+    opacity: 0;
+}
+
+#ngo .ngo_col .col:hover:after {
+    visibility: visible;
+    opacity: 1;
+
+}
+
+#ngo .ngo_col .col:hover {
+    box-shadow: -28px 28px 30px -3px rgba(0, 0, 0, 0.2);
+    -webkit-box-shadow: -28px 28px 30px -3px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: -28px 28px 30px -3px rgba(0, 0, 0, 0.2);
+}
+
+#ngo .ngo_col {
+    display: flex;
+    justify-content: space-between;
+}
+
+#ngo .ngo_col .col h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #1E1D4C;
+    margin-top: 22px;
+    margin-bottom: 13px;
+    text-align: center;
+}
+
+#ngo .ngo_col .col p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #5E6282;
+}
+
+/* ================================
+            Ngo Part End
+================================== */
+
+/* ================================
+            Sign Up Part Start
+================================== */
+.sign_up {
+    padding: 96px 0 98px;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
+
+.sign_class {
+    background: #fff;
+    margin: 0 auto;
+    width: 690px;
+    text-align: center;
+    padding: 80px 0 98px;
+}
+
+.sign_box {
+    justify-content: center;
+    display: flex;
+    width: 420px;
+    margin: 19px auto 22px;
+
+}
+
+.sign_icon {
+    display: flex;
+    width: 40%;
+    padding: 12px 17px;
+    border: 1px solid #E4D9D9;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+    align-items: center;
+    margin: 0 17px;
+
+}
+
+.sign_class h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #212B27;
+    font-family: 'Poppins', sans-serif;
+}
+
+.sign_class h4 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #B1A0A0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.sign_icon p {
+    font-size: 9px;
+    font-weight: 500;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+    margin-left: 8px;
+
+}
+
+.sign_class form .email {
+    width: 568px;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+    padding: 31px 0 31px 21px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+    font-weight: 400;
+    color: #BDADAD;
+    font-family: 'Poppins', sans-serif;
+    margin: 35px 0 47px;
+
+}
+
+.sign_class form .password {
+    width: 568px;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+    padding: 31px 0 31px 21px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+    font-weight: 400;
+    color: #BDADAD;
+    font-family: 'Poppins', sans-serif;
+
+
+}
+
+.sign_class form span {
+    position: relative;
+    color: #BDADAD;
+}
+
+.sign_class form span i {
+    position: absolute;
+    right: 31px;
+    top: 0px;
+    font-size: 22px;
+}
+
+.sign_class a {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    color: #fff;
+    border: 3px solid transparent;
+    padding: 17px 112px;
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+    background: #FF0090;
+    margin-top: 91px;
+    margin-bottom: 67px;
+}
+
+.sign_class p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgba(0, 0, 0, 0.42);
+
+}
+
+.sign_class p span {
+    color: #000000;
+
+}
+
+/* ================================
+            Sign Up Part End
+================================== */
+
+/* ================================
+            Menu Part Start
+================================== */
+#donate {
+    padding: 94px 0 207px;
+    position: relative;
+    overflow: hidden;
+}
+
+#donate .donate_text .big_shape {
+    position: absolute;
+    top: -300px;
+    left: -300px;
+}
+
+#donate .donate_text .star {
+    position: absolute;
+    top: 50px;
+    right: 62px;
+}
+
+.donate_text {
+    text-align: center;
+
+}
+
+.donate_text h4 {
+    font-size: 18px;
+    color: #5E6282;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+
+}
+
+.donate_text h2 {
+    font-size: 46px;
+    font-weight: 600;
+    color: #14183E;
+    font-family: 'Poppins', sans-serif;
+    margin: 10px 0 70px;
+}
+
+.donate_row {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.donate_col {
+    width: 352px;
+    border-radius: 24px;
+    -webkit-border-radius: 24px;
+    -moz-border-radius: 24px;
+    -ms-border-radius: 24px;
+    -o-border-radius: 24px;
+    position: relative;
+    -webkit-box-shadow: 0px 33px 62px -5px rgba(0,0,0,0.75);
+-moz-box-shadow: 0px 33px 62px -5px rgba(0,0,0,0.75);
+box-shadow: 0px 33px 62px -5px rgba(0,0,0,0.75);
+}
+
+.donate_white {
+    display: flex;
+    background: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    /* width: 352px; */
+    padding: 31px 5px 44px 22px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+
+.donate_icon {
+    width: 52%;
+}
+
+.donate_col img {
+    width: 100%;
+    border-radius: 24px;
+    -webkit-border-radius: 24px;
+    -moz-border-radius: 24px;
+    -ms-border-radius: 24px;
+    -o-border-radius: 24px;
+}
+
+.donate_col h5 {
+    color: #5E6282;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    padding-bottom: 27px;
+}
+
+.donate_col h5 i {
+    font-size: 30px;
+    color: #000000;
+}
+
+.donate_white .donate_btn a {
+    background: #72C9CD;
+    color: #fff;
+    padding: 21px 50px;
+    z-index: 1;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    margin-left: 5px;
+}
+
+.donate_col:nth-child(2) .donate_white .donate_btn a {
+    background: #F1A501;
+}
+
+.donate_col:nth-child(3) .donate_white .donate_btn a {
+    background: #DF6951;
+}
+
+/* ================================
+            Menu Part End
+================================== */
+
+/* ================================
+            Menu Part Start
+================================== */
+#contact_part{
+    padding: 67px 0 113px;
+    overflow: hidden;
+
+}
+.contact{
+    display: flex;
+    justify-content: space-between;
+}
+ .contact_text h2{
+    margin-left: 47px;
+    font-size: 62px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    color: #000000;
+
+}
+.contact_box {
+    padding: 20px 47px;
+    background: #FB2780;
+    display: flex;
+    width: 60%;
+    border-top-right-radius: 32px;
+    margin: 70px 0;
+    
+}
+.contact_box h3{
+
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+
+}
+.contact_box .item ul{
+    display: flex;
+}
+.contact_col img{
+    border-top-left-radius: 32px;
+    border-bottom-right-radius: 32px;
+    width: 100%;
+
+}
+.contact_box .item ul li a {
+	/* width: 102px; */
+	/* height: 40px; */
+	font-family: 'Poppins', sans-serif;
+	font-weight: 700;
+	font-size: 22px;
+	margin-left: 76px;
+	color: #fff;
+	border: 3px solid transparent;
+	padding: 5px 20px;
+	border-radius: 40px;
+	-webkit-border-radius: 40px;
+	-moz-border-radius: 40px;
+	-ms-border-radius: 40px;
+	-o-border-radius: 40px;
+	transition: all linear .3s;
+	-webkit-transition: all linear .3s;
+	-moz-transition: all linear .3s;
+	-ms-transition: all linear .3s;
+	-o-transition: all linear .3s;
+	text-align: right;
+	position: relative;
+}
+.contact_box a .dropdown3 ul{
+    position: absolute;
+}
+.contact_box .itemdd ul li a .dropdown3 ul li{
+    display: block;
+
+}
+.contact_box a i{
+    margin-left: 22px;
+}
+.contact_col{
+    width: 38%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    margin: 0 50px;
+    background: #fff;
+    z-index: 1;
+    border-top-left-radius: 32px;
+    border-bottom-right-radius: 32px;
+}
+.con_white{
+    padding: 25px;
+}
+.contact_col p{
+    color: #718096;
+    font-size: 18px;
+    font-weight: 500;
+	font-family: 'Poppins', sans-serif;
+}
+.contact_col h4{
+    font-size: 14;
+    font-weight: 400;
+    color: #718096;
+    font-family: 'Inter', sans-serif;
+}
+.contact_col h3{
+    font-size: 20;
+    font-weight: 700;
+    color: #2D3748;
+    font-family: 'Inter', sans-serif;
+    margin: 25px 0;
+
+}
+.con_bot a:hover{
+    background: #FB2780;
+    color: #fff;
+}
+
+.con_bot a{
+    padding: 14px;
+    border: 1px solid #FB2780;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    color: #000000;
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+    font-weight: 700;
+}
+
+.con_bot{
+    display: flex;
+    margin-top: 42px ;
+    justify-content: space-between;
+    padding: 25px 47px 20px 24px;
+    z-index: -3;
+}
+.con_shape{
+    position: relative;
+}
+.con_shape img {
+	position: absolute;
+	bottom: -378px;
+	right: -375px;
+}
+
+/* 
+.contact_box  a .dropdown ul{
+    background: violet;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    padding: 10px 20px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    transform: rotateY(90deg);
+    -webkit-transform: rotateY(90deg);
+    -moz-transform: rotateY(90deg);
+    -ms-transform: rotateY(90deg);
+    -o-transform: rotateY(90deg);
+    transition: all linear .3s;
+    -webkit-transition: all linear .3s;
+    -moz-transition: all linear .3s;
+    -ms-transition: all linear .3s;
+    -o-transition: all linear .3s;
+}
+.contact_box a:hover .dropdown {
+    transform: rotateY(0);
+    -webkit-transform: rotateY(0);
+    -moz-transform: rotateY(0);
+    -ms-transform: rotateY(0);
+    -o-transform: rotateY(0);
+}
+.contact_box .dropdown li {
+    display: block;
+} */
+/* nav .nav_item .item {
+    height: 50px;
+    width: 60%;
+    height: 50px;
+} */
+
+/* nav .nav_item .item ul {
+    text-align: right;
+}
+
+nav .nav_item .item ul li {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+    margin: 0 20px;
+    position: relative;
+}
+
+nav .nav_item .item ul li a {
+    color: #212832;
+}
+
+nav .nav_item .item ul li a i {
+    margin-left: 22px;
+} */
+
+
+/* ================================
+            Menu Part End
+================================== */
